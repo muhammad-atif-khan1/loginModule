@@ -1,0 +1,88 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body{
+   display: flex;
+  justify-content: center;
+   height: 100vh;
+   
+ 
+}
+
+.bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(images.jpg); /* 👈 change this to your image name */
+  background-size: cover;
+  background-position: center;
+  filter: blur(12px);  /* 👈 only this layer is blurred */
+  z-index: -1;        /* 👈 sends it behind main content */
+}
+
+.main{
+ z-index: 1;
+height: 450px;
+width: 410px;
+text-align: center;
+ margin: 20px;
+ border-radius: 10px;
+ margin-top: 70px;
+ background-color: white;
+}
+
+img{
+  height: 180px;
+  width: 55%;
+  object-fit: contain;
+  margin-top: 0px;
+  
+}
+
+.input-box {
+  position: relative;           /* allows icon to position inside */
+  width: 290px;  
+  margin-left: 70px;
+}
+.input-box .input {
+  width: 100%;
+  padding: 10px 35px 10px 10px; /* add right padding for icon */
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.input-box i {
+  position: absolute;
+  right: 10px;                  /* move inside from right side */
+  top: 50%;
+  transform: translateY(-50%);  /* center vertically */
+  color: gray;
+}
+
+button{
+  height: 30px;
+  width: 180px;
+  color: white;
+  background-color: #1060A5;
+  border: none;
+
+}
+ div .anchor{
+  color: #1060A5;
+  text-decoration: none;
+  font-size: 13px;
+}
+p{
+  font-size: 13px;
+ 
+}
+p a{
+ text-decoration: none;
+ color: #1060A5;;
+}
